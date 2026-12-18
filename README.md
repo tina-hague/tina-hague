@@ -8,9 +8,9 @@ Hello! My name is Tina and I am a programmer for FIRST Robotics team 4738 - The 
 ---
 
 ### Credentials
-| Java | Python | HTML & CSS | TRUST Certificate | Part 107 Certificate |
-| --- | --- | --- | --- | --- |
-| <img width="150px" height="150px" alt="it-specialist-java" src="https://github.com/user-attachments/assets/6fc32ac2-4498-4809-8e84-d6db903f4f78" /> | <img width="150px" height="150px" alt="it-specialist-python" src="https://github.com/user-attachments/assets/60e212cf-f117-48ae-9970-394e474ece5c" /> | <img width="150px" height="150px" alt="it-specialist-html-and-css" src="https://github.com/user-attachments/assets/06f26ba4-d32f-4189-b22a-7efd49396550" /> | <img width="150px" height="auto" alt="image" src="https://github.com/user-attachments/assets/dc314479-49cc-47a5-bf06-6cfb6df601f2" /> | <img width="150px" height="auto" alt="image" src="https://github.com/user-attachments/assets/33123d2f-0662-44a8-a079-1685c20630c0" /> |
+| Software Development | Java | Python | HTML & CSS | TRUST Certificate | Part 107 Certificate |
+| --- | --- | --- | --- | --- | --- |
+| <a href="https://www.credly.com/badges/a16a0619-c9ee-4420-9c24-d52172b0d1c2/public_url"><img width="150px" height="150px" alt="it-specialist-software-development" src="https://github.com/user-attachments/assets/cf699fe4-98a4-4a8e-918d-3c3e9af234c9"/></a> | <a href="https://www.credly.com/badges/9cda9bda-c77b-4a5f-b4d3-34ba2e7c8282/public_url"><img width="150px" height="150px" alt="it-specialist-java" src="https://github.com/user-attachments/assets/6fc32ac2-4498-4809-8e84-d6db903f4f78"/></a> | <a href="https://www.credly.com/badges/7ab4d5d6-8fe6-45e0-a1a5-4e839baa0aa8/public_url"><img width="150px" height="150px" alt="it-specialist-python" src="https://github.com/user-attachments/assets/60e212cf-f117-48ae-9970-394e474ece5c"/></a> | <a href="https://www.credly.com/badges/6db49ec7-98ae-42f7-920b-987061895b58/public_url"><img width="150px" height="150px" alt="it-specialist-html-and-css" src="https://github.com/user-attachments/assets/06f26ba4-d32f-4189-b22a-7efd49396550"/></a> | <img width="150px" height="auto" alt="trust-certificate" src="https://github.com/user-attachments/assets/dc314479-49cc-47a5-bf06-6cfb6df601f2"/> | <img width="150px" height="auto" alt="part-107-certificate" src="https://github.com/user-attachments/assets/33123d2f-0662-44a8-a079-1685c20630c0"/> |
 
 ### Tools I've Used
 | Software | Hardware |
